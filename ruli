@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>শুভ জন্মদিন রুলি (M😁)!~সরি দেরিতে উইশ করলাম</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 50%, #feada6 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow-x: hidden;
+            text-align: center;
+            padding: 20px;
+        }
+
+        /* ব্যাকগ্রাউন্ড ফ্লোটিং হার্টস */
+        .heart-bg {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+            z-index: 0;
+            top: 0;
+            left: 0;
+            pointer-events: none;
+        }
+
+        .heart-bg span {
+            position: absolute;
+            display: block;
+            width: 20px;
+            height: 20px;
+            background: rgba(255, 105, 180, 0.4);
+            clip-path: path('M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z');
+            animation: float 10s infinite linear;
+            bottom: -50px;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(0) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(-100vh) rotate(360deg); opacity: 0; }
+        }
+
+        /* মূল কার্ড কন্টেইনার */
+        .card {
+            background: rgba(255, 255, 255, 0.88);
+            backdrop-filter: blur(8px);
+            border: 3px solid #ff4d6d;
+            border-radius: 25px;
+            padding: 30px 20px;
+            max-width: 520px;
+            width: 100%;
+            box-shadow: 0 15px 35px rgba(255, 77, 109, 0.35);
+            position: relative;
+            z-index: 10;
+        }
+
+        /* রুলি  নাম হাইলাইট ডিজাইন */
+        .name-header {
+            color: #d80032;
+            font-size: 32px;
+            font-weight: 800;
+            text-shadow: 2px 2px 4px rgba(255, 77, 109, 0.3);
+            margin-bottom: 5px;
+            letter-spacing: 1px;
+        }
+
+        .subtitle {
+            color: #ff4d6d;
+            font-size: 18px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        /* কিউট টেডি */
+        .teddy-img {
+            width: 120px;
+            animation: bounce 2s infinite ease-in-out;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        h1 {
+            color: #c1121f;
+            font-size: 26px;
+            margin: 10px 0;
+        }
+
+        /* প্রাইমারি সেলিব্রেশন বাটন */
+        .btn-celebrate {
+            background: linear-gradient(45deg, #ff4d6d, #ff758f);
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            font-size: 18px;
+            font-weight: bold;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(255, 77, 109, 0.4);
+            transition: all 0.3s ease;
+            margin-top: 15px;
+        }
+
+        .btn-celebrate:hover {
+            transform: scale(1.05);
+            box-shadow: 0 8px 20px rgba(255, 77, 109, 0.6);
+        }
+
+        /* হিডেন সেকশন */
+        .hidden {
+            display: none;
+        }
+
+        /* বয়স ও দিনের স্ট্যাটিস্টিকস */
+        .stats-box {
+            background: #fff0f3;
+            border: 2px dashed #ff4d6d;
+            border-radius: 15px;
+            padding: 15px;
+            margin: 20px 0;
+            color: #590d22;
+            font-size: 16px;
+            line-height: 1.7;
+        }
+
+        .highlight {
+            color: #d80032;
+            font-weight: bold;
+            font-size: 18px;
+        }
+
+        /* উপহারের রিবন */
+        .ribbon-container {
+            margin: 15px 0;
+            cursor: pointer;
+            display: inline-block;
+        }
+
+        .ribbon {
+            background: #d80032;
+            color: white;
+            padding: 12px 25px;
+            border-radius: 8px;
+            position: relative;
+            font-weight: bold;
+            display: inline-block;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+            animation: pulse 1.5s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.03); }
+            100% { transform: scale(1); }
+        }
+
+        /* স্পেশাল মেসেজ */
+        .message-box {
+            background: linear-gradient(to right, #ffe5ec, #ffc2d1);
+            border-radius: 15px;
+            padding: 20px;
+            margin-top: 15px;
+            color: #800f2f;
+            text-align: left;
+            line-height: 1.8;
+            font-size: 16px;
+            border-left: 5px solid #ff4d6d;
+        }
+
+        .signature {
+            text-align: right;
+            font-weight: bold;
+            margin-top: 15px;
+            color: #d80032;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- ফ্লোটিং ব্যাকগ্রাউন্ড হার্টস -->
+    <div class="heart-bg" id="heartBg"></div>
+
+    <div class="card">
+        <!-- ফ্রন্ট পেজে নাম ধরে হাইলাইট -->
+        <div class="name-header">❤️ RuLi ❤️</div>
+        <div class="subtitle">✨ শুভ জন্মদিন, আমার প্রিয় Best Friend! ✨</div>
+
+        <!-- টেডি বিয়ারের ছবি -->
+        <div class="teddy-container">
+            <svg class="teddy-img" viewBox="0 0 100 100">
+                <circle cx="30" cy="25" r="12" fill="#b5838d" />
+                <circle cx="70" cy="25" r="12" fill="#b5838d" />
+                <circle cx="30" cy="25" r="7" fill="#ffb4a2" />
+                <circle cx="70" cy="25" r="7" fill="#ffb4a2" />
+                <circle cx="50" cy="45" r="28" fill="#b5838d" />
+                <circle cx="42" cy="40" r="3" fill="#000" />
+                <circle cx="58" cy="40" r="3" fill="#000" />
+                <ellipse cx="50" cy="48" rx="8" ry="6" fill="#e5989b" />
+                <circle cx="50" cy="46" r="2.5" fill="#000" />
+                <path d="M50 75 C 50 75, 35 60, 35 52 C 35 47, 42 45, 50 50 C 58 45, 65 47, 65 52 C 65 60, 50 75, 50 75 Z" fill="#ff4d6d"/>
+            </svg>
+        </div>
+
+        <h1>🎉 Celebration Time! 🎉</h1>
+        <p style="color: #ff4d6d; font-weight: 500;">
+            আজকের এই স্পেশাল ভালোবাসা মাখানো দিনে তোমার সুন্দর হাসির জন্য এই আয়োজন!<br><b>
+এ দাঁতাল হাসিস না কেন? এমনি সময় তো অনেক হাসির</b>
+        </p>
+        
+        <button class="btn-celebrate" id="celebrateBtn" onclick="startCelebration()">
+            রুলি তুমি কি দেখতে চাও তুমি কতদিন ধরে এই পৃথিবীটাকে অতিষ্ঠ করে রেখেছো?<br>বিশেষ করে আমাকে 😗 ✨(((SUuMOoN)))💦
+        </button>
+
+        <!-- সেলিব্রেশন সেকশন -->
+        <div id="celebrationDetails" class="hidden">
+            <div class="stats-box">
+                🎂 <b>প্রিয় রুলি , তোমার জন্ম তারিখ:</b> 14 July, 2009<br>
+                ✨ <b>আজ পর্যন্ত আমার মানসিক বন্ধুর বেঁচে থাকার সময়:</b> <span id="daysCount" class="highlight"></span> দিন!<br>
+                🎈 <b>আজ MR Ru Li এর:</b> <span id="ageCount" class="highlight"></span> তম জন্মদিন! 🎉
+            </div>
+
+            <p style="color: #800f2f; margin-bottom: 10px; font-weight: 600;">
+                Ruli My Friend, তোমার জন্য একটি ভালোবাসার উপহার অপেক্ষা করছে! 🎁
+            </p>
+
+            <div class="ribbon-container" onclick="openWish()">
+                <div class="ribbon">🎀 প্রিয় রুলি বেগমের স্পেশাল উইশ দেখতে রিবনে ক্লিক করো 🎀</div>
+            </div>
+        </div>
+
+        <!-- স্পেশাল বার্তা -->
+        <div id="wishMessage" class="hidden message-box">
+            <p>🌸 <b>শুভ জন্মদিন, প্রিয় রুলি <i> (MAKSUDA)!</i></b> 🌸</p>
+            <p>আজকের এই সুন্দর ও বিশেষ দিনে তোমার জীবন ভালোবাসার লাল ও গোলাপি আভায় রঙিন হয়ে উঠুক। প্রকৃতির সমস্ত স্নিগ্ধতা আর ভালোবাসা যেন তোমার চারেপাশে সবসময় থাকে। ঈশ্বর তোমাকে পৃথিবীর সব সুখ, আনন্দ ও সাফল্য দান করুন।</p>
+            <p style="margin-top: 10px;"> <b>
+                তুমি সবসময় হাসিখুশি থেকো। আমার হৃদয়ের গভীর থেকে তোমার জন্য অনেক ভালোবাসা রইলো। দোয়া করি সারা জীবন যেন আমাদের এই বন্ধনটা এমন মিষ্টি থাকে এবং তুমি যেন তোমার হৃদয়ে আমাকে একজন ভালো বন্ধু হিসেবে সবসময় মনে রাখো!</b><br>
+সত্যি বলছি তুই অনেক একটা ভালো মেয়ে,, আমি যতদিন তোর সাথে থেকেছি ততদিন অনেক আনন্দে ছিলাম 😊
+তোর কথা খুব মনে পড়ে বন্ধু 🙂 তুই বেস্ট 🩷🩷
+            </p>
+            <div class="signature">
+                অনেক ভালোবাসাসহ,<br>
+                তোমার সবচেয়ে ভালো বন্ধু,<br>
+                <b>~ SUMON BISWAS ❤️</b>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // ব্যাকগ্রাউন্ডে উড়ানো ভালোবাসার চিহ্ন
+        const heartBg = document.getElementById('heartBg');
+        for (let i = 0; i < 20; i++) {
+            const heart = document.createElement('span');
+            heart.style.left = Math.random() * 100 + '%';
+            heart.style.animationDelay = Math.random() * 5 + 's';
+            heart.style.animationDuration = (Math.random() * 5 + 5) + 's';
+            heartBg.appendChild(heart);
+        }
+
+        // বয়স এবং দিন গণনা
+        function calculateStats() {
+            const birthDate = new Date('2009-07-14');
+            const today = new Date();
+            
+            // দিন 
+            const diffTime = Math.abs(today - birthDate);
+            const diffDays = Math.floor(diffTime / (1000 * 60 * 60 * 24));
+            
+            // কততম জন্মদিন 🩷
+            let age = today.getFullYear() - birthDate.getFullYear();
+            const monthDiff = today.getMonth() - birthDate.getMonth();
+            if (monthDiff < 0 || (monthDiff === 0 && today.getDate() < birthDate.getDate())) {
+                age--;
+            }
+
+            document.getElementById('daysCount').innerText = diffDays.toLocaleString('bn-BD');
+            document.getElementById('ageCount').innerText = (age).toLocaleString('bn-BD');
+        }
+
+        function startCelebration() {
+            calculateStats();
+            document.getElementById('celebrateBtn').style.display = 'none';
+            document.getElementById('celebrationDetails').classList.remove('hidden');
+        }
+
+        function openWish() {
+            document.getElementById('wishMessage').classList.remove('hidden');
+            alert("💖 শুভ জন্মদিন <b>MAKSUDA RAHMAN</b> 🙃! তোমার জীবন সবসময় ভালোবাসায় ভরে উঠুক! 💖");
+        }
+    </script>
+</body>
+</html>
+                                        
